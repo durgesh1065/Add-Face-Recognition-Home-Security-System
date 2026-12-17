@@ -16,4 +16,3 @@ This project is a home security system that uses a camera and face recognition t
 ## 3. Suggested Tech Stack
 - **Language:** Python
 - **Libraries:** OpenCV, `face_recognition` (or DeepFace), `pygame` / `playsound` (for beep and siren audio)
-- **Alerts:** Telegram Bot API or Twilio (for instant phone photos and siren button)
